@@ -2,7 +2,7 @@ from datetime import datetime, timedelta, timezone
 from atproto import Client, models
 
 # --- KONFIGURATION ---
-HANDLE = "kleine-zettel.eurosky.social"
+HANDLE = "your-handle.bsky.social"
 APP_PASSWORD = "abcd-ef1g-2hi3-4j5k"  # Dein App-Passwort hier eintragen
 TARGET_URL = "boellerallenachbarntot.de"
 # AT-URI der Moderationsliste (muss vom Typ 'modlist' sein) - entsprechend der bereits erstellten Modlist ändern
